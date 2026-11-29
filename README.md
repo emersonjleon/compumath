@@ -92,6 +92,7 @@ Del perceptrón a las redes profundas, siempre con PyTorch (requiere la Sección
 | 5 | Redes convolucionales (convolución a mano, filtros de bordes, mapas de características, padding, max pooling, nn.Conv2d, comparación con la red densa, robustez al desplazamiento, filtros aprendidos) | [Guía](https://claude.ai/artifact/Ntch2wQrS732qRscqqdcr2) | [Notebook](lecciones/seccion4_redes/leccion05/RN_Leccion05_Redes_convolucionales.ipynb) |
 | 6 | Entrenar mejor (impulso y Adam a mano y en PyTorch, sobreajuste, dropout, train/eval, aumento de datos, inicialización de Kaiming, pesos en cero) | [Guía](https://claude.ai/artifact/HmgH3CzzZhEpy1rRE7x8jv) | [Notebook](lecciones/seccion4_redes/leccion06/RN_Leccion06_Entrenar_mejor.ipynb) |
 | 7 | Transferencia de aprendizaje (ojos y cabeza con dígitos, ResNet-18 preentrenada con ImageNet, extractor de características, CIFAR-10 con 500 fotos, vecinos en el espacio de características, congelar y ajuste fino) | [Guía](https://claude.ai/artifact/5uvjJhrHsstYBGV2GiNBN9) | [Notebook](lecciones/seccion4_redes/leccion07/RN_Leccion07_Transferencia_de_aprendizaje.ipynb) |
+| 8 | Texto y embeddings (vocabulario y one-hot, similitud coseno, coocurrencias, skip-gram con nn.Embedding, clasificador de opiniones con EmbeddingBag, el problema del orden) | [Guía](https://claude.ai/artifact/YKXBNnUZjxQ51rcByq8euB) | [Notebook](lecciones/seccion4_redes/leccion08/RN_Leccion08_Texto_y_embeddings.ipynb) |
 
 </details>
 
