@@ -93,6 +93,7 @@ Del perceptrón a las redes profundas, siempre con PyTorch (requiere la Sección
 | 6 | Entrenar mejor (impulso y Adam a mano y en PyTorch, sobreajuste, dropout, train/eval, aumento de datos, inicialización de Kaiming, pesos en cero) | [Guía](https://claude.ai/artifact/HmgH3CzzZhEpy1rRE7x8jv) | [Notebook](lecciones/seccion4_redes/leccion06/RN_Leccion06_Entrenar_mejor.ipynb) |
 | 7 | Transferencia de aprendizaje (ojos y cabeza con dígitos, ResNet-18 preentrenada con ImageNet, extractor de características, CIFAR-10 con 500 fotos, vecinos en el espacio de características, congelar y ajuste fino) | [Guía](https://claude.ai/artifact/5uvjJhrHsstYBGV2GiNBN9) | [Notebook](lecciones/seccion4_redes/leccion07/RN_Leccion07_Transferencia_de_aprendizaje.ipynb) |
 | 8 | Texto y embeddings (vocabulario y one-hot, similitud coseno, coocurrencias, skip-gram con nn.Embedding, clasificador de opiniones con EmbeddingBag, el problema del orden) | [Guía](https://claude.ai/artifact/YKXBNnUZjxQ51rcByq8euB) | [Notebook](lecciones/seccion4_redes/leccion08/RN_Leccion08_Texto_y_embeddings.ipynb) |
+| 9 | Redes recurrentes y secuencias (neurona recurrente a mano, memoria con numpy, nn.RNN, predicción de series de tiempo, opiniones con negación, padding, desvanecimiento, LSTM y GRU) | [Guía](https://claude.ai/artifact/AFzgJjQpBmjgqQgf2Q5qyh) | [Notebook](lecciones/seccion4_redes/leccion09/RN_Leccion09_Redes_recurrentes.ipynb) |
 
 </details>
 
