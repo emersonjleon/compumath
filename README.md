@@ -95,6 +95,7 @@ Del perceptrón a las redes profundas, siempre con PyTorch (requiere la Sección
 | 8 | Texto y embeddings (vocabulario y one-hot, similitud coseno, coocurrencias, skip-gram con nn.Embedding, clasificador de opiniones con EmbeddingBag, el problema del orden) | [Guía](https://claude.ai/artifact/YKXBNnUZjxQ51rcByq8euB) | [Notebook](lecciones/seccion4_redes/leccion08/RN_Leccion08_Texto_y_embeddings.ipynb) |
 | 9 | Redes recurrentes y secuencias (neurona recurrente a mano, memoria con numpy, nn.RNN, predicción de series de tiempo, opiniones con negación, padding, desvanecimiento, LSTM y GRU) | [Guía](https://claude.ai/artifact/AFzgJjQpBmjgqQgf2Q5qyh) | [Notebook](lecciones/seccion4_redes/leccion09/RN_Leccion09_Redes_recurrentes.ipynb) |
 | 10 | Autoencoders (autoencoder lineal a mano y PCA, autoencoders de MNIST, tamaño del código, espacio latente, generar e interpolar, quitar ruido, detectar anomalías) | [Guía](https://claude.ai/artifact/G5hVMtrLbcUH6iLuCySzkb) | [Notebook](lecciones/seccion4_redes/leccion10/RN_Leccion10_Autoencoders.ipynb) |
+| 11 | Atención y transformers (búsqueda suave, autoatención, posiciones, máscara causal, mini transformer en PyTorch) | [Guía](https://claude.ai/artifact/STET5a2A2Mv3PytHUT6CsH) | [Notebook](lecciones/seccion4_redes/leccion11/RN_Leccion11_Atencion_y_transformers.ipynb) |
 
 </details>
 
